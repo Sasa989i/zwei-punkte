@@ -1,0 +1,1 @@
+12-27 08:14:20.200  2986  3191 W ZweiPunkte: not in the app: /favicon.ico
